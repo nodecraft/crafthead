@@ -334,18 +334,44 @@ impl BodyRenderer {
 		asset_provider: &dyn crate::asset_provider::AssetProvider,
 		asset_root: &str,
 	) -> Vec<particles::ParticleSprite> {
-		// Head accessories are the only cosmetics that ship particles so far.
-		let model_particles = config
-			.skin
-			.head_accessory
+		let skin = &config.skin;
+		let registry = &self.registry;
+		let hidden_slots = self.hidden_skin_slots(config);
+		let ear_accessory = skin
+			.ear_accessory
 			.as_deref()
-			.and_then(|id| {
-				cosmetics::resolve_part(&self.registry.head_accessories, id.split('.').next()?)
-			})
-			.and_then(|part| part.def.particles.as_deref());
-		let Some(model_particles) = model_particles else {
+			.filter(|_| !hidden_slots.iter().any(|s| s == "EarAccessory"));
+		let worn = [
+			(skin.head_accessory.as_deref(), &registry.head_accessories),
+			(skin.face_accessory.as_deref(), &registry.face_accessories),
+			(ear_accessory, &registry.ear_accessories),
+			(skin.cape.as_deref(), &registry.capes),
+			(skin.gloves.as_deref(), &registry.gloves),
+			(skin.overtop.as_deref(), &registry.overtops),
+			(skin.undertop.as_deref(), &registry.undertops),
+			(skin.overpants.as_deref(), &registry.overpants),
+			(skin.pants.as_deref(), &registry.pants),
+			(skin.shoes.as_deref(), &registry.shoes),
+		];
+
+		let mut model_particles = Vec::new();
+		for (id_full, map) in worn {
+			let Some(id_full) = id_full else {
+				continue;
+			};
+			let mut parts = id_full.split('.');
+			let Some(resolution) = parts.next().and_then(|id| cosmetics::resolve_part(map, id))
+			else {
+				continue;
+			};
+			let modifiers: Vec<&str> = parts.collect();
+			let variant_id = resolution.variant_id(&modifiers);
+			model_particles.extend(resolution.particles(variant_id).cloned());
+		}
+		if model_particles.is_empty() {
 			return Vec::new();
-		};
+		}
+
 		let manifest = asset_provider
 			.load_bytes(&format!("{}/{}", asset_root, particles::MANIFEST_PATH))
 			.ok()
@@ -354,9 +380,10 @@ impl BodyRenderer {
 			return Vec::new();
 		};
 		particles::snapshot(
-			model_particles,
+			&model_particles,
 			&manifest,
 			&self.scene.nodes,
+			&self.faces,
 			asset_provider,
 			asset_root,
 		)

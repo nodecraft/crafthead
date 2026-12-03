@@ -49,6 +49,7 @@ pub struct CosmeticVariant {
 	pub textures: Option<HashMap<String, TextureVariant>>,
 	/// Old part id this variant replaces; saved skins referencing it remap to this part + variant (renamed variant).
 	pub fallback_part_id: Option<String>,
+	pub particles: Option<Vec<crate::particles::ModelParticle>>,
 }
 
 #[derive(Debug, Clone, Deserialize)]
@@ -97,6 +98,34 @@ pub struct PartResolution<'a> {
 	pub def: &'a CosmeticDefinition,
 	/// Set only by a variant-level `FallbackPartId` (renamed variant).
 	pub forced_variant: Option<String>,
+}
+
+impl PartResolution<'_> {
+	/// A variant-level fallback forces its variant; otherwise the first id modifier naming one of the part's variants.
+	pub fn variant_id<'s>(&'s self, modifiers: &[&'s str]) -> Option<&'s str> {
+		self.forced_variant.as_deref().or_else(|| {
+			let variants = self.def.variants.as_ref()?;
+			modifiers
+				.iter()
+				.find(|m| variants.contains_key(**m))
+				.copied()
+		})
+	}
+
+	/// Particles declared on the part itself plus those on the selected variant
+	pub fn particles<'s>(
+		&'s self,
+		variant_id: Option<&str>,
+	) -> impl Iterator<Item = &'s crate::particles::ModelParticle> {
+		let variant_particles =
+			variant_id.and_then(|id| self.def.variants.as_ref()?.get(id)?.particles.as_deref());
+		self.def
+			.particles
+			.as_deref()
+			.into_iter()
+			.chain(variant_particles)
+			.flatten()
+	}
 }
 
 /// Resolve a saved cosmetic id against a category map, following rename fallbacks on a miss.
@@ -346,6 +375,7 @@ mod tests {
 			greyscale_texture: None,
 			textures: None,
 			fallback_part_id: fallback.map(str::to_string),
+			particles: None,
 		}
 	}
 
