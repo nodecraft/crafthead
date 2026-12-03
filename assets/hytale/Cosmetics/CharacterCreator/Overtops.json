@@ -533,7 +533,7 @@
   {
     "Id": "SantaJacket",
     "Name": "avatarCustomization.overtops.SantaJacket.name",
-    "Model": "Cosmetics/Overtops/Overtops_Long_Sleeve.blockymodel",
+    "Model": "Cosmetics/Overtops/Santa_Jacket.blockymodel",
     "GreyscaleTexture": "Cosmetics/Overtops/Overtops_Long_Sleeve_Textures/Santa_Jacket_Greyscale.png",
     "GradientSet": "Fantasy_Cotton"
   },
@@ -1182,5 +1182,87 @@
     "Entitlements": [
       "game.founder"
     ]
+  },
+  {
+    "Id": "WinterPufferJacket",
+    "Name": "avatarCustomization.overtops.WinterPufferJacket.name",
+    "Model": "Cosmetics/Overtops/WinterJacket.blockymodel",
+    "GreyscaleTexture": "Cosmetics/Overtops/CollaredJacket_Texture/WinterJacket.png",
+    "GradientSet": "Colored_Cotton"
+  },
+  {
+    "Id": "Gingerbread_Dress",
+    "Name": "avatarCustomization.overtops.GingerbreadDress.name",
+    "Model": "Cosmetics/Overtops/Gingerbread_Dress.blockymodel",
+    "GreyscaleTexture": "Cosmetics/Overtops/Gingerbread_Dress.png",
+    "GradientSet": "Colored_Cotton",
+    "Entitlements": [
+      "game.founder"
+    ]
+  },
+  {
+    "Name": "avatarCustomization.overtops.GiftbearerRobe.name",
+    "Model": "Cosmetics/Overtops/Giftbearer_Robe.blockymodel",
+    "Id": "Giftbearer_Robe",
+    "GreyscaleTexture": "Cosmetics/Overtops/Giftbearer_Robe.png",
+    "GradientSet": "Fantasy_Cotton",
+    "Entitlements": [
+      "game.deluxe",
+      "game.founder"
+    ]
+  },
+  {
+    "Id": "UglySweater",
+    "Name": "avatarCustomization.overtops.UglySweater.name",
+    "Model": "Cosmetics/Overtops/Overtops_Long_Sleeve.blockymodel",
+    "GreyscaleTexture": "Cosmetics/Overtops/Overtops_Long_Sleeve_Textures/UglyFestive/Festive_Polarneck_Texture_Greyscale.png",
+    "GradientSet": "Colored_Cotton",
+    "Variants": {
+      "Kweebec": {
+        "Model": "Cosmetics/Overtops/Overtops_Long_Sleeve.blockymodel",
+        "GreyscaleTexture": "Cosmetics/Overtops/Overtops_Long_Sleeve_Textures/UglyFestive/Festive_Polarneck_Texture_Greyscale.png",
+        "NameKey": "avatarCustomization.variants.pattern.festive_kweebec",
+        "Icon": "CharacterCreator/VariantIcons/UglySweater/kweebec.png"
+      },
+      "Pattern": {
+        "Model": "Cosmetics/Overtops/Overtops_Long_Sleeve.blockymodel",
+        "GreyscaleTexture": "Cosmetics/Overtops/Overtops_Long_Sleeve_Textures/UglyFestive/Festive_Wool_Jersey_Greyscale.png",
+        "NameKey": "avatarCustomization.variants.pattern.festive_pattern",
+        "Icon": "CharacterCreator/VariantIcons/UglySweater/pattern.png"
+      },
+      "Hypixel": {
+        "Model": "Cosmetics/Overtops/Overtops_Long_Sleeve.blockymodel",
+        "GreyscaleTexture": "Cosmetics/Overtops/Overtops_Long_Sleeve_Textures/UglyFestive/Festive_Hypixel_Sweater_Plain.png",
+        "NameKey": "avatarCustomization.variants.pattern.festive_hypixel",
+        "Icon": "CharacterCreator/VariantIcons/UglySweater/hypixel.png"
+      }
+    },
+    "Entitlements": [
+      "game.base",
+      "game.deluxe",
+      "game.founder"
+    ]
+  },
+  {
+    "Name": "avatarCustomization.overtops.Toymaker_Tunic.name",
+    "Model": "Cosmetics/Overtops/Toymaker_Tunic.blockymodel",
+    "Id": "Toymaker_Tunic",
+    "GreyscaleTexture": "Cosmetics/Overtops/Toymaker_Tunic.png",
+    "GradientSet": "Fantasy_Cotton",
+    "Entitlements": [
+      "game.deluxe",
+      "game.founder"
+    ]
+  },
+  {
+    "Id": "HytaleAlumni_Jacket",
+    "Name": "avatarCustomization.overtops.HytaleAlumni_Jacket.name",
+    "Model": "Cosmetics/Overtops/VarsityJacket.blockymodel",
+    "GreyscaleTexture": "Cosmetics/Overtops/VarsityJacket_HytaleAlumni.png",
+    "GradientSet": "Fantasy_Cotton",
+    "Entitlements": [
+      "cosmetics.alumni"
+    ],
+    "HiddenIfLocked": true
   }
 ]

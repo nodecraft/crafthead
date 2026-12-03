@@ -340,5 +340,61 @@
     "Model": "Cosmetics/Face_Accessories/Bandana.blockymodel",
     "GreyscaleTexture": "Cosmetics/Face_Accessories/Bandana.png",
     "GradientSet": "Fantasy_Cotton_Dark"
+  },
+  {
+    "Id": "SkiGoggles",
+    "Name": "avatarCustomization.faceaccessory.SkiGoggles.name",
+    "Model": "Cosmetics/Face_Accessories/Ski_Goggles.blockymodel",
+    "Textures": {
+      "Yellow": {
+        "Texture": "Cosmetics/Face_Accessories/SkiGoggles_Textures/SkiGoggles_6.png",
+        "BaseColor": [
+          "#ffe057"
+        ]
+      },
+      "Red": {
+        "Texture": "Cosmetics/Face_Accessories/SkiGoggles_Textures/SkiGoggles_1.png",
+        "BaseColor": [
+          "#fb5529"
+        ]
+      },
+      "Pink": {
+        "Texture": "Cosmetics/Face_Accessories/SkiGoggles_Textures/SkiGoggles_7.png",
+        "BaseColor": [
+          "#ff79ab"
+        ]
+      },
+      "Purple": {
+        "Texture": "Cosmetics/Face_Accessories/SkiGoggles_Textures/SkiGoggles_4.png",
+        "BaseColor": [
+          "#a846f8"
+        ]
+      },
+      "Blue": {
+        "Texture": "Cosmetics/Face_Accessories/SkiGoggles_Textures/SkiGoggles_2.png",
+        "BaseColor": [
+          "#2950fb"
+        ]
+      },
+      "Green": {
+        "Texture": "Cosmetics/Face_Accessories/SkiGoggles_Textures/SkiGoggles_3.png",
+        "BaseColor": [
+          "#11df62"
+        ]
+      },
+      "White": {
+        "Texture": "Cosmetics/Face_Accessories/SkiGoggles_Textures/SkiGoggles_5.png",
+        "BaseColor": [
+          "#daece1"
+        ]
+      }
+    }
+  },
+  {
+    "Id": "ReadingGlasses",
+    "Name": "avatarCustomization.faceaccessory.ReadingGlasses.name",
+    "Model": "Cosmetics/Face_Accessories/Glasses.blockymodel",
+    "GreyscaleTexture": "Cosmetics/Face_Accessories/Glasses_Textures/Reading_Glasses.png",
+    "GradientSet": "Colored_Cotton"
   }
 ]

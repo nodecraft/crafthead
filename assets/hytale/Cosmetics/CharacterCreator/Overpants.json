@@ -241,5 +241,15 @@
     "Entitlements": [
       "game.founder"
     ]
+  },
+  {
+    "Id": "CandyCaneStockings",
+    "Name": "avatarCustomization.overpants.CandyCaneStockings.name",
+    "Model": "Cosmetics/Overpants/Long_Socks.blockymodel",
+    "GreyscaleTexture": "Cosmetics/Overpants/Long_Socks_Textures/Candycane_Stockings.png",
+    "GradientSet": "Colored_Cotton",
+    "Entitlements": [
+      "game.founder"
+    ]
   }
 ]

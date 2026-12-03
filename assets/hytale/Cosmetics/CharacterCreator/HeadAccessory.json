@@ -267,8 +267,8 @@
     "HeadAccessoryType": "HalfCovering",
     "Id": "SantaHat",
     "Name": "avatarCustomization.headaccessory.SantaHat.name",
-    "Model": "Cosmetics/Head/SantaHat.blockymodel",
-    "GreyscaleTexture": "Cosmetics/Head/SantaHat_Texture/SantaHat_Greyscale_Texture.png",
+    "Model": "Cosmetics/Head/Santa_Hat.blockymodel",
+    "GreyscaleTexture": "Cosmetics/Head/Santa_Hat.png",
     "GradientSet": "Fantasy_Cotton"
   },
   {
@@ -953,6 +953,31 @@
     ]
   },
   {
+    "HeadAccessoryType": "HalfCovering",
+    "Id": "WaffleCone",
+    "Name": "avatarCustomization.headaccessory.WaffleCone.name",
+    "Model": "Cosmetics/Head/Cone.blockymodel",
+    "GreyscaleTexture": "Cosmetics/Head/Cone_Textures/Waffle_Cone_Texture.png",
+    "GradientSet": "Colored_Cotton",
+    "Variants": {
+      "Waffle": {
+        "NameKey": "avatarCustomization.variants.headaccessory.Ice_Cream_Cone_Waffle.name",
+        "Model": "Cosmetics/Head/Cone.blockymodel",
+        "GreyscaleTexture": "Cosmetics/Head/Cone_Textures/Waffle_Cone_Texture.png",
+        "FallbackPartId": "WaffleCone"
+      },
+      "Paper": {
+        "NameKey": "avatarCustomization.variants.headaccessory.Ice_Cream_Cone_Paper.name",
+        "Model": "Cosmetics/Head/Cone.blockymodel",
+        "GreyscaleTexture": "Cosmetics/Head/Cone_Textures/Paper_Cone_Texture.png"
+      }
+    },
+    "Entitlements": [
+      "game.deluxe",
+      "game.founder"
+    ]
+  },
+  {
     "HeadAccessoryType": "FullyCovering",
     "Id": "GoblinPilot_Helmet",
     "Name": "avatarCustomization.headaccessory.GoblinPilot_Helmet.name",
@@ -1380,7 +1405,8 @@
     "HidesSkinProperties": [
       "Ears",
       "EarAccessory",
-      "FacialHair"
+      "FacialHair",
+      "FaceAccessory"
     ],
     "GradientSet": "Pastel_Cotton",
     "Variants": {
@@ -1437,5 +1463,184 @@
       "EarAccessory",
       "FaceAccessory"
     ]
+  },
+  {
+    "HeadAccessoryType": "Simple",
+    "Id": "Earmuffs",
+    "Name": "avatarCustomization.headaccessory.Earmuffs.name",
+    "Model": "Cosmetics/Head/Earmuffs.blockymodel",
+    "GreyscaleTexture": "Cosmetics/Head/Earmuffs.png",
+    "GradientSet": "Pastel_Cotton",
+    "HidesSkinProperties": [
+      "Ears",
+      "EarAccessory"
+    ]
+  },
+  {
+    "HeadAccessoryType": "Simple",
+    "Id": "Festive_Tiara",
+    "Name": "avatarCustomization.headaccessory.FestiveTiara.name",
+    "GradientSet": "Colored_Cotton",
+    "Model": "Cosmetics/Head/Tiara_Festive.blockymodel",
+    "GreyscaleTexture": "Cosmetics/Head/Tiara_Festive_Texture.png",
+    "Entitlements": [
+      "game.founder",
+      "game.deluxe"
+    ]
+  },
+  {
+    "HeadAccessoryType": "HalfCovering",
+    "Id": "PomPomBeanie",
+    "Name": "avatarCustomization.headaccessory.PomPomBeanie.name",
+    "Model": "Cosmetics/Head/PomPomBeanie.blockymodel",
+    "GreyscaleTexture": "Cosmetics/Head/PomPomBeanie.png",
+    "GradientSet": "Pastel_Cotton"
+  },
+  {
+    "HeadAccessoryType": "HalfCovering",
+    "Id": "Gingerbread_Cap",
+    "Name": "avatarCustomization.headaccessory.GingerbreadCap.name",
+    "GradientSet": "Colored_Cotton",
+    "Model": "Cosmetics/Head/Gingerbread_Cap.blockymodel",
+    "GreyscaleTexture": "Cosmetics/Head/Gingerbread_Cap.png",
+    "Entitlements": [
+      "game.founder"
+    ]
+  },
+  {
+    "HeadAccessoryType": "HalfCovering",
+    "Id": "Giftbearer_Hat",
+    "Name": "avatarCustomization.headaccessory.GiftbearerHat.name",
+    "Model": "Cosmetics/Head/Giftbearer_Hat.blockymodel",
+    "GreyscaleTexture": "Cosmetics/Head/Giftbearer_Hat.png",
+    "GradientSet": "Fantasy_Cotton",
+    "Variants": {
+      "Default": {
+        "GreyscaleTexture": "Cosmetics/Head/Giftbearer_Hat.png",
+        "Model": "Cosmetics/Head/Giftbearer_Hat_Alt.blockymodel",
+        "NameKey": "avatarCustomization.variants.default"
+      },
+      "Bell": {
+        "GreyscaleTexture": "Cosmetics/Head/Giftbearer_Hat.png",
+        "Model": "Cosmetics/Head/Giftbearer_Hat.blockymodel",
+        "NameKey": "avatarCustomization.variants.style.bell"
+      }
+    },
+    "Entitlements": [
+      "game.deluxe",
+      "game.founder"
+    ]
+  },
+  {
+    "HeadAccessoryType": "Simple",
+    "Id": "Tiara_HeartofWinter",
+    "Name": "avatarCustomization.headaccessory.Tiara_HeartofWinter.name",
+    "Model": "Cosmetics/Head/Tiara_HeartofWinter.blockymodel",
+    "Textures": {
+      "Blue": {
+        "BaseColor": [
+          "#60d4d8"
+        ],
+        "Texture": "Cosmetics/Head/Tiara_HeartofWinter/Tiara_HeartofWinter_Blue_Texture.png"
+      },
+      "Pink": {
+        "Texture": "Cosmetics/Head/Tiara_HeartofWinter/Tiara_HeartofWinter_Pink_Texture.png",
+        "BaseColor": [
+          "#eca6ba"
+        ]
+      },
+      "Green": {
+        "Texture": "Cosmetics/Head/Tiara_HeartofWinter/Tiara_HeartofWinter_Green_Texture.png",
+        "BaseColor": [
+          "#73ca7d"
+        ]
+      },
+      "Yellow": {
+        "Texture": "Cosmetics/Head/Tiara_HeartofWinter/Tiara_HeartofWinter_Yellow_Texture.png",
+        "BaseColor": [
+          "#f5d094"
+        ]
+      }
+    },
+    "Entitlements": [
+      "game.founder"
+    ]
+  },
+  {
+    "HeadAccessoryType": "Simple",
+    "Id": "Horns_Reindeer",
+    "Name": "avatarCustomization.headaccessory.Horns_Reindeer.name",
+    "Variants": {
+      "Winter": {
+        "Model": "Cosmetics/Head/Horns_Winter_Reindeer.blockymodel",
+        "GreyscaleTexture": "Cosmetics/Head/Horns_Winter_Reindeer_Texture.png",
+        "NameKey": "avatarCustomization.variants.headaccessory.ReindeerWinter.name"
+      },
+      "Reindeer": {
+        "Model": "Cosmetics/Head/Horns_Reindeer.blockymodel",
+        "NameKey": "avatarCustomization.variants.headaccessory.ReindeerDefault.name",
+        "GreyscaleTexture": "Cosmetics/Head/Horns_Reindeer_Texture.png"
+      }
+    },
+    "Model": "Cosmetics/Head/Horns_Winter_Reindeer.blockymodel",
+    "GreyscaleTexture": "Cosmetics/Head/Horns_Winter_Reindeer_Texture.png",
+    "GradientSet": "Fantasy_Cotton",
+    "Entitlements": [
+      "game.base",
+      "game.deluxe",
+      "game.founder"
+    ]
+  },
+  {
+    "HeadAccessoryType": "HalfCovering",
+    "Id": "Toymaker_Hat",
+    "Name": "avatarCustomization.headaccessory.Toymaker_Hat.name",
+    "Model": "Cosmetics/Head/Toymaker_Hat.blockymodel",
+    "GreyscaleTexture": "Cosmetics/Head/Toymaker_Hat.png",
+    "GradientSet": "Fantasy_Cotton",
+    "Entitlements": [
+      "game.deluxe",
+      "game.founder"
+    ]
+  },
+  {
+    "HeadAccessoryType": "HalfCovering",
+    "Id": "FirstLightModder_HardHat",
+    "Name": "avatarCustomization.headaccessory.FirstLightModder_HardHat.name",
+    "Model": "Cosmetics/Head/FirstLightModder_HardHat.blockymodel",
+    "GreyscaleTexture": "Cosmetics/Head/FirstLightModder_HardHat.png",
+    "GradientSet": "Colored_Cotton",
+    "Entitlements": [
+      "cosmetics.first_light_modder"
+    ],
+    "HiddenIfLocked": true
+  },
+  {
+    "HeadAccessoryType": "Simple",
+    "Id": "Creator_Headphones",
+    "Name": "avatarCustomization.headaccessory.Creator_Headphones.name",
+    "Model": "Cosmetics/Head/Headphones_Creator.blockymodel",
+    "GreyscaleTexture": "Cosmetics/Head/Headphones_Creator.png",
+    "GradientSet": "Colored_Cotton",
+    "HidesSkinProperties": [
+      "Ears",
+      "EarAccessory"
+    ],
+    "Entitlements": [
+      "cosmetics.creator"
+    ],
+    "HiddenIfLocked": true
+  },
+  {
+    "HeadAccessoryType": "HalfCovering",
+    "Id": "HytaleAlumni_Cap",
+    "Name": "avatarCustomization.headaccessory.HytaleAlumni_Cap.name",
+    "GradientSet": "Fantasy_Cotton",
+    "Model": "Cosmetics/Head/Cap_Hytale.blockymodel",
+    "GreyscaleTexture": "Cosmetics/Head/Cap_Hytale.png",
+    "Entitlements": [
+      "cosmetics.alumni"
+    ],
+    "HiddenIfLocked": true
   }
 ]

@@ -194,7 +194,7 @@
     "Name": "avatarCustomization.shoes.SantaBoots.name",
     "Model": "Cosmetics/Shoes/Boots_Leather.blockymodel",
     "GreyscaleTexture": "Cosmetics/Shoes/Boots_Leather_Textures/Santa_Greyscale.png",
-    "GradientSet": "Fantasy_Cotton"
+    "GradientSet": "Faded_Leather"
   },
   {
     "Id": "ElfBoots",
@@ -618,5 +618,63 @@
     "Model": "Cosmetics/Shoes/HeeledFlatsBow.blockymodel",
     "GreyscaleTexture": "Cosmetics/Shoes/HeeledFlatsBow.png",
     "GradientSet": "Pastel_Cotton"
+  },
+  {
+    "Id": "SheepskinBoots",
+    "Name": "avatarCustomization.shoes.SheepskinBoots.name",
+    "Model": "Cosmetics/Shoes/QuiltedBoots.blockymodel",
+    "Textures": {
+      "Default": {
+        "Texture": "Cosmetics/Shoes/QuiltedBoots_Textures/SheepskinBoots.png",
+        "BaseColor": [
+          "#c38859"
+        ]
+      }
+    }
+  },
+  {
+    "Id": "Gingerbread_Boots",
+    "Name": "avatarCustomization.shoes.GingerbreadBoots.name",
+    "Model": "Cosmetics/Shoes/Gingerbread_Boots.blockymodel",
+    "GreyscaleTexture": "Cosmetics/Shoes/Gingerbread_Boots.png",
+    "GradientSet": "Colored_Cotton",
+    "Entitlements": [
+      "game.founder"
+    ]
+  },
+  {
+    "Id": "Giftbearer_Boots",
+    "Name": "avatarCustomization.shoes.GiftbearerBoots.name",
+    "Model": "Cosmetics/Shoes/Giftbearer_Boots.blockymodel",
+    "Entitlements": [
+      "game.deluxe",
+      "game.founder"
+    ],
+    "Textures": {
+      "Default": {
+        "Texture": "Cosmetics/Shoes/Giftbearer_Boots.png",
+        "BaseColor": [
+          "#7d453c"
+        ]
+      }
+    }
+  },
+  {
+    "Id": "Garden_Boots",
+    "Name": "avatarCustomization.shoes.Garden_Boots.name",
+    "Model": "Cosmetics/Shoes/GardenBoots.blockymodel",
+    "GreyscaleTexture": "Cosmetics/Shoes/GardenBoots_Textures/GardenBoots_Greyscale.png",
+    "GradientSet": "Pastel_Cotton"
+  },
+  {
+    "Id": "Toymaker_Boots",
+    "Name": "avatarCustomization.shoes.Toymaker_Boots.name",
+    "Model": "Cosmetics/Shoes/Toymaker_Boots.blockymodel",
+    "GreyscaleTexture": "Cosmetics/Shoes/Toymaker_Boots.png",
+    "GradientSet": "Fantasy_Cotton",
+    "Entitlements": [
+      "game.deluxe",
+      "game.founder"
+    ]
   }
 ]

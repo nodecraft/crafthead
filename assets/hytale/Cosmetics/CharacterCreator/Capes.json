@@ -578,5 +578,480 @@
     "Tags": [
       "Fantasy"
     ]
+  },
+  {
+    "Id": "Cape_Giftbearer",
+    "Name": "avatarCustomization.capes.Giftbearer_Cape.name",
+    "GradientSet": "Fantasy_Cotton",
+    "Variants": {
+      "Neck_Piece": {
+        "NameKey": "avatarCustomization.variants.default",
+        "Model": "Cosmetics/Capes/Cape_Giftbearer.blockymodel",
+        "GreyscaleTexture": "Cosmetics/Capes/Cape_Giftbearer.png"
+      },
+      "NoNeck": {
+        "NameKey": "avatarCustomization.variants.capes.no_neck",
+        "Model": "Cosmetics/Capes/Cape_Giftbearer_NoNeck.blockymodel",
+        "GreyscaleTexture": "Cosmetics/Capes/Cape_Giftbearer.png"
+      }
+    },
+    "Entitlements": [
+      "game.deluxe",
+      "game.founder"
+    ]
+  },
+  {
+    "Id": "Cape_Fur",
+    "Name": "avatarCustomization.capes.Cape_Fur.name",
+    "Variants": {
+      "Neck_Piece": {
+        "NameKey": "avatarCustomization.variants.default",
+        "Model": "Cosmetics/Capes/Cape_Fur.blockymodel",
+        "Textures": {
+          "Brown": {
+            "Texture": "Cosmetics/Capes/Cape_Fur/Cape_Fur_Brown.png",
+            "BaseColor": [
+              "#673b16"
+            ]
+          },
+          "Yellow": {
+            "Texture": "Cosmetics/Capes/Cape_Fur/Cape_Fur_Yellow.png",
+            "BaseColor": [
+              "#c2964d"
+            ]
+          },
+          "Red": {
+            "Texture": "Cosmetics/Capes/Cape_Fur/Cape_Fur_Red.png",
+            "BaseColor": [
+              "#964a3e"
+            ]
+          },
+          "Black": {
+            "Texture": "Cosmetics/Capes/Cape_Fur/Cape_Fur_Black.png",
+            "BaseColor": [
+              "#434764"
+            ]
+          },
+          "Grey": {
+            "Texture": "Cosmetics/Capes/Cape_Fur/Cape_Fur_Grey.png",
+            "BaseColor": [
+              "#a7a3a1"
+            ]
+          },
+          "White": {
+            "Texture": "Cosmetics/Capes/Cape_Fur/Cape_Fur_White.png",
+            "BaseColor": [
+              "#d8d8d7"
+            ]
+          }
+        }
+      },
+      "NoNeck": {
+        "NameKey": "avatarCustomization.variants.capes.no_neck",
+        "Model": "Cosmetics/Capes/Cape_Fur_NoNeck.blockymodel",
+        "Textures": {
+          "Brown": {
+            "Texture": "Cosmetics/Capes/Cape_Fur/Cape_Fur_Brown.png",
+            "BaseColor": [
+              "#673b16"
+            ]
+          },
+          "Yellow": {
+            "Texture": "Cosmetics/Capes/Cape_Fur/Cape_Fur_Yellow.png",
+            "BaseColor": [
+              "#c2964d"
+            ]
+          },
+          "Red": {
+            "Texture": "Cosmetics/Capes/Cape_Fur/Cape_Fur_Red.png",
+            "BaseColor": [
+              "#964a3e"
+            ]
+          },
+          "Black": {
+            "Texture": "Cosmetics/Capes/Cape_Fur/Cape_Fur_Black.png",
+            "BaseColor": [
+              "#434764"
+            ]
+          },
+          "Grey": {
+            "Texture": "Cosmetics/Capes/Cape_Fur/Cape_Fur_Grey.png",
+            "BaseColor": [
+              "#a7a3a1"
+            ]
+          },
+          "White": {
+            "Texture": "Cosmetics/Capes/Cape_Fur/Cape_Fur_White.png",
+            "BaseColor": [
+              "#d8d8d7"
+            ]
+          }
+        }
+      }
+    },
+    "Entitlements": [
+      "game.deluxe",
+      "game.founder"
+    ]
+  },
+  {
+    "Id": "Cape_HeartofWinter",
+    "Name": "avatarCustomization.capes.Cape_HeartofWinter.name",
+    "Variants": {
+      "Neck_Piece": {
+        "NameKey": "avatarCustomization.variants.default",
+        "Model": "Cosmetics/Capes/Cape_HeartofWinter.blockymodel",
+        "Textures": {
+          "Blue": {
+            "Texture": "Cosmetics/Capes/Cape_HeartofWinter_Textures/Cape_HeartofWinter_Blue_Texture.png",
+            "BaseColor": [
+              "#60d4d8"
+            ]
+          },
+          "Pink": {
+            "Texture": "Cosmetics/Capes/Cape_HeartofWinter_Textures/Cape_HeartofWinter_Pink_Texture.png",
+            "BaseColor": [
+              "#eca6ba"
+            ]
+          },
+          "Green": {
+            "Texture": "Cosmetics/Capes/Cape_HeartofWinter_Textures/Cape_HeartofWinter_Green_Texture.png",
+            "BaseColor": [
+              "#73ca7d"
+            ]
+          },
+          "Yellow": {
+            "Texture": "Cosmetics/Capes/Cape_HeartofWinter_Textures/Cape_HeartofWinter_Yellow_Texture.png",
+            "BaseColor": [
+              "#f5d094"
+            ]
+          }
+        },
+        "Particles": [
+          {
+            "SystemId": "Cosmetic_HeartOfWinter_Cape",
+            "TargetNodeName": "Chest",
+            "PositionOffset": {
+              "Y": 0.16
+            }
+          },
+          {
+            "SystemId": "Cosmetic_HeartOfWinter_Cape_Upper",
+            "TargetNodeName": "Cape1",
+            "Scale": 1,
+            "RotationOffset": {
+              "Yaw": -6,
+              "Pitch": 0,
+              "Roll": 0
+            },
+            "PositionOffset": {
+              "X": 0.22,
+              "Y": -0.11,
+              "Z": -0.05
+            }
+          },
+          {
+            "SystemId": "Cosmetic_HeartOfWinter_Cape_Lower",
+            "TargetNodeName": "Cape3",
+            "Scale": 1.15,
+            "RotationOffset": {
+              "Yaw": -12,
+              "Pitch": 7,
+              "Roll": 0
+            },
+            "PositionOffset": {
+              "X": 0.22,
+              "Y": 0.14,
+              "Z": -0.11
+            }
+          }
+        ]
+      },
+      "NoNeck": {
+        "NameKey": "avatarCustomization.variants.capes.no_neck",
+        "Model": "Cosmetics/Capes/Cape_HeartofWinter_NoNeck.blockymodel",
+        "Textures": {
+          "Blue": {
+            "Texture": "Cosmetics/Capes/Cape_HeartofWinter_Textures/Cape_HeartofWinter_Blue_Texture.png",
+            "BaseColor": [
+              "#60d4d8"
+            ]
+          },
+          "Pink": {
+            "Texture": "Cosmetics/Capes/Cape_HeartofWinter_Textures/Cape_HeartofWinter_Pink_Texture.png",
+            "BaseColor": [
+              "#eca6ba"
+            ]
+          },
+          "Green": {
+            "Texture": "Cosmetics/Capes/Cape_HeartofWinter_Textures/Cape_HeartofWinter_Green_Texture.png",
+            "BaseColor": [
+              "#73ca7d"
+            ]
+          },
+          "Yellow": {
+            "Texture": "Cosmetics/Capes/Cape_HeartofWinter_Textures/Cape_HeartofWinter_Yellow_Texture.png",
+            "BaseColor": [
+              "#f5d094"
+            ]
+          }
+        },
+        "Particles": [
+          {
+            "SystemId": "Cosmetic_HeartOfWinter_Cape_Upper",
+            "TargetNodeName": "Cape1",
+            "Scale": 1,
+            "RotationOffset": {
+              "Yaw": -6,
+              "Pitch": 0,
+              "Roll": 0
+            },
+            "PositionOffset": {
+              "X": 0.22,
+              "Y": -0.11,
+              "Z": -0.05
+            }
+          },
+          {
+            "SystemId": "Cosmetic_HeartOfWinter_Cape_Lower",
+            "TargetNodeName": "Cape3",
+            "Scale": 1.15,
+            "RotationOffset": {
+              "Yaw": -12,
+              "Pitch": 7,
+              "Roll": 0
+            },
+            "PositionOffset": {
+              "X": 0.22,
+              "Y": 0.14,
+              "Z": -0.11
+            }
+          }
+        ]
+      },
+      "Neck_Piece_NoEffects": {
+        "NameKey": "avatarCustomization.variants.effects.no_effect",
+        "Model": "Cosmetics/Capes/Cape_HeartofWinter.blockymodel",
+        "Textures": {
+          "Blue": {
+            "Texture": "Cosmetics/Capes/Cape_HeartofWinter_Textures/Cape_HeartofWinter_Blue_Texture.png",
+            "BaseColor": [
+              "#60d4d8"
+            ]
+          },
+          "Pink": {
+            "Texture": "Cosmetics/Capes/Cape_HeartofWinter_Textures/Cape_HeartofWinter_Pink_Texture.png",
+            "BaseColor": [
+              "#eca6ba"
+            ]
+          },
+          "Green": {
+            "Texture": "Cosmetics/Capes/Cape_HeartofWinter_Textures/Cape_HeartofWinter_Green_Texture.png",
+            "BaseColor": [
+              "#73ca7d"
+            ]
+          },
+          "Yellow": {
+            "Texture": "Cosmetics/Capes/Cape_HeartofWinter_Textures/Cape_HeartofWinter_Yellow_Texture.png",
+            "BaseColor": [
+              "#f5d094"
+            ]
+          }
+        }
+      }
+    },
+    "Entitlements": [
+      "game.founder"
+    ]
+  },
+  {
+    "Id": "Cape_Gift_Bow",
+    "Name": "avatarCustomization.capes.Cape_Gift_Bow.name",
+    "Model": "Cosmetics/Capes/Cape_Gift_Bow.blockymodel",
+    "GreyscaleTexture": "Cosmetics/Capes/Cape_Gift_Bow_Texture.png",
+    "GradientSet": "Colored_Cotton",
+    "Entitlements": [
+      "game.founder"
+    ]
+  },
+  {
+    "Id": "Cape_HypixelTeam",
+    "Name": "avatarCustomization.capes.Cape_HypixelTeam.name",
+    "GradientSet": "Hair",
+    "Variants": {
+      "Silver": {
+        "NameKey": "avatarCustomization.variants.capes.silver",
+        "FallbackPartId": "Cape_HypixelTeam",
+        "Model": "Cosmetics/Capes/Cape_Partners.blockymodel",
+        "GreyscaleTexture": "Cosmetics/Capes/Cape_Partners/Cape_Partners_Base_Texture.png",
+        "Icon": "CharacterCreator/VariantIcons/Cape/Silver.png"
+      },
+      "Gold": {
+        "NameKey": "avatarCustomization.variants.capes.gold",
+        "Model": "Cosmetics/Capes/Cape_Partners.blockymodel",
+        "GreyscaleTexture": "Cosmetics/Capes/Cape_Partners/Cape_Partners_Base_Gold_Texture.png",
+        "Icon": "CharacterCreator/VariantIcons/Cape/Gold.png"
+      },
+      "Black": {
+        "NameKey": "avatarCustomization.variants.capes.black",
+        "Model": "Cosmetics/Capes/Cape_Partners.blockymodel",
+        "GreyscaleTexture": "Cosmetics/Capes/Cape_Partners/Cape_Partners_Base_Black_Texture.png",
+        "Icon": "CharacterCreator/VariantIcons/Cape/Black.png"
+      },
+      "NoNeckSilver": {
+        "NameKey": "avatarCustomization.variants.capes.no_neck_silver",
+        "Model": "Cosmetics/Capes/Cape_Partners_NoNeck.blockymodel",
+        "GreyscaleTexture": "Cosmetics/Capes/Cape_Partners/Cape_Partners_Base_Texture.png",
+        "Icon": "CharacterCreator/VariantIcons/Cape/NoNeckSilver.png"
+      },
+      "NoNeckGold": {
+        "NameKey": "avatarCustomization.variants.capes.no_neck_gold",
+        "Model": "Cosmetics/Capes/Cape_Partners_NoNeck.blockymodel",
+        "GreyscaleTexture": "Cosmetics/Capes/Cape_Partners/Cape_Partners_Base_Gold_Texture.png",
+        "Icon": "CharacterCreator/VariantIcons/Cape/NoNeckGold.png"
+      },
+      "NoNeckBlack": {
+        "NameKey": "avatarCustomization.variants.capes.no_neck_black",
+        "Model": "Cosmetics/Capes/Cape_Partners_NoNeck.blockymodel",
+        "GreyscaleTexture": "Cosmetics/Capes/Cape_Partners/Cape_Partners_Base_Black_Texture.png",
+        "Icon": "CharacterCreator/VariantIcons/Cape/NoNeckBlack.png"
+      }
+    },
+    "Entitlements": [
+      "cosmetics.hypixel_team"
+    ],
+    "HiddenIfLocked": true
+  },
+  {
+    "Id": "Cape_HytaleAlumni",
+    "Name": "avatarCustomization.capes.Cape_HytaleAlumni.name",
+    "GradientSet": "Fantasy_Cotton",
+    "Variants": {
+      "Neck_Piece": {
+        "NameKey": "avatarCustomization.variants.default",
+        "FallbackPartId": "Cape_HytaleAlumni",
+        "Model": "Cosmetics/Capes/Cape_Partners.blockymodel",
+        "GreyscaleTexture": "Cosmetics/Capes/Cape_Partners/Cape_Partners_Alumni_Base_Texture.png"
+      },
+      "NoNeck": {
+        "NameKey": "avatarCustomization.variants.capes.no_neck",
+        "Model": "Cosmetics/Capes/Cape_Partners_NoNeck.blockymodel",
+        "GreyscaleTexture": "Cosmetics/Capes/Cape_Partners/Cape_Partners_Alumni_Base_Texture.png"
+      }
+    },
+    "Entitlements": [
+      "cosmetics.alumni"
+    ],
+    "HiddenIfLocked": true
+  },
+  {
+    "Id": "Cape_Creator",
+    "Name": "avatarCustomization.capes.Cape_Creator.name",
+    "GradientSet": "Fantasy_Cotton",
+    "Variants": {
+      "Neck_Piece": {
+        "NameKey": "avatarCustomization.variants.default",
+        "FallbackPartId": "Cape_Creator",
+        "Model": "Cosmetics/Capes/Cape_Partners.blockymodel",
+        "GreyscaleTexture": "Cosmetics/Capes/Cape_Partners/Cape_Partners_Creator_Base_Texture.png"
+      },
+      "NoNeck": {
+        "NameKey": "avatarCustomization.variants.capes.no_neck",
+        "Model": "Cosmetics/Capes/Cape_Partners_NoNeck.blockymodel",
+        "GreyscaleTexture": "Cosmetics/Capes/Cape_Partners/Cape_Partners_Creator_Base_Texture.png"
+      }
+    },
+    "Entitlements": [
+      "cosmetics.creator"
+    ],
+    "HiddenIfLocked": true
+  },
+  {
+    "Id": "Cape_Partner",
+    "Name": "avatarCustomization.capes.Cape_Partner.name",
+    "GradientSet": "Fantasy_Cotton",
+    "Variants": {
+      "Neck_Piece": {
+        "NameKey": "avatarCustomization.variants.default",
+        "FallbackPartId": "Cape_Partner",
+        "Model": "Cosmetics/Capes/Cape_Partners.blockymodel",
+        "GreyscaleTexture": "Cosmetics/Capes/Cape_Partners/Cape_Partners_Partner_Base_Texture.png"
+      },
+      "NoNeck": {
+        "NameKey": "avatarCustomization.variants.capes.no_neck",
+        "Model": "Cosmetics/Capes/Cape_Partners_NoNeck.blockymodel",
+        "GreyscaleTexture": "Cosmetics/Capes/Cape_Partners/Cape_Partners_Partner_Base_Texture.png"
+      }
+    },
+    "Entitlements": [
+      "cosmetics.partner"
+    ],
+    "HiddenIfLocked": true
+  },
+  {
+    "Id": "Cape_Services",
+    "Name": "avatarCustomization.capes.Cape_Services.name",
+    "GradientSet": "Fantasy_Cotton",
+    "Variants": {
+      "Neck_Piece": {
+        "NameKey": "avatarCustomization.variants.default",
+        "FallbackPartId": "Cape_Services",
+        "Model": "Cosmetics/Capes/Cape_Partners.blockymodel",
+        "GreyscaleTexture": "Cosmetics/Capes/Cape_Partners/Cape_Partners_ThirdPartyServices_Base_Texture.png"
+      },
+      "NoNeck": {
+        "NameKey": "avatarCustomization.variants.capes.no_neck",
+        "Model": "Cosmetics/Capes/Cape_Partners_NoNeck.blockymodel",
+        "GreyscaleTexture": "Cosmetics/Capes/Cape_Partners/Cape_Partners_ThirdPartyServices_Base_Texture.png"
+      }
+    },
+    "Entitlements": [
+      "cosmetics.services"
+    ],
+    "HiddenIfLocked": true
+  },
+  {
+    "Id": "Cape_Translator",
+    "Name": "avatarCustomization.capes.Cape_Translator.name",
+    "GradientSet": "Fantasy_Cotton",
+    "Variants": {
+      "Neck_Piece": {
+        "NameKey": "avatarCustomization.variants.default",
+        "FallbackPartId": "Cape_Translator",
+        "Model": "Cosmetics/Capes/Cape_Partners.blockymodel",
+        "GreyscaleTexture": "Cosmetics/Capes/Cape_Partners/Cape_Partners_Translator_Base_Texture.png"
+      },
+      "NoNeck": {
+        "NameKey": "avatarCustomization.variants.capes.no_neck",
+        "Model": "Cosmetics/Capes/Cape_Partners_NoNeck.blockymodel",
+        "GreyscaleTexture": "Cosmetics/Capes/Cape_Partners/Cape_Partners_Translator_Base_Texture.png"
+      }
+    },
+    "Entitlements": [
+      "cosmetics.translator"
+    ],
+    "HiddenIfLocked": true
+  },
+  {
+    "Id": "Cape_FirstLightModder",
+    "Name": "avatarCustomization.capes.Cape_FirstLightModder.name",
+    "GradientSet": "Fantasy_Cotton",
+    "Variants": {
+      "Neck_Piece": {
+        "NameKey": "avatarCustomization.variants.default",
+        "FallbackPartId": "Cape_FirstLightModder",
+        "Model": "Cosmetics/Capes/Cape_Partners.blockymodel",
+        "GreyscaleTexture": "Cosmetics/Capes/Cape_Partners/Cape_Partners_FirstLightModders_Base_Texture.png"
+      },
+      "NoNeck": {
+        "NameKey": "avatarCustomization.variants.capes.no_neck",
+        "Model": "Cosmetics/Capes/Cape_Partners_NoNeck.blockymodel",
+        "GreyscaleTexture": "Cosmetics/Capes/Cape_Partners/Cape_Partners_FirstLightModders_Base_Texture.png"
+      }
+    },
+    "Entitlements": [
+      "cosmetics.first_light_modder"
+    ],
+    "HiddenIfLocked": true
   }
 ]
