@@ -212,10 +212,12 @@ impl HytaleSkin {
 		// head front
 		let head_front_skew =
 			Projection::from_matrix([1.0, 0.0, 0.0, -SKEW_A, SKEW_B, SKEW_A, 0.0, 0.0, 1.0])
-				.unwrap() * Projection::translate(
-				x_offset + 7.5 * scale - 0.5,
-				(x_offset + 8.0 * scale) + z_offset - 0.5,
-			) * Projection::scale(scale, scale);
+				.unwrap()
+				* Projection::translate(
+					x_offset + 7.5 * scale - 0.5,
+					(x_offset + 8.0 * scale) + z_offset - 0.5,
+				)
+				* Projection::scale(scale, scale);
 		warp_into(
 			&head_orig_front.into_rgba8(),
 			&head_front_skew,
