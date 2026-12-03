@@ -446,5 +446,481 @@
     "Entitlements": [
       "game.founder"
     ]
+  },
+  {
+    "Name": "avatarCustomization.gloves.WoollyMittens.name",
+    "Model": "Cosmetics/Gloves/WoollyMittens.blockymodel",
+    "Id": "WoollyMittens",
+    "GreyscaleTexture": "Cosmetics/Gloves/WoollyMittens.png",
+    "GradientSet": "Pastel_Cotton"
+  },
+  {
+    "Name": "avatarCustomization.gloves.Bracer_HeartofWinter.name",
+    "Model": "Cosmetics/Gloves/Bracer_HeartofWinter.blockymodel",
+    "Id": "Bracer_HeartofWinter",
+    "Entitlements": [
+      "game.founder"
+    ],
+    "Textures": {
+      "Blue": {
+        "BaseColor": [
+          "#60d4d8"
+        ],
+        "Texture": "Cosmetics/Gloves/Bracer_HeartofWinter/Bracer_HeartofWinter_Blue_Texture.png"
+      },
+      "Pink": {
+        "Texture": "Cosmetics/Gloves/Bracer_HeartofWinter/Bracer_HeartofWinter_Pink_Texture.png",
+        "BaseColor": [
+          "#eca6ba"
+        ]
+      },
+      "Green": {
+        "Texture": "Cosmetics/Gloves/Bracer_HeartofWinter/Bracer_HeartofWinter_Green_Texture.png",
+        "BaseColor": [
+          "#73ca7d"
+        ]
+      },
+      "Yellow": {
+        "Texture": "Cosmetics/Gloves/Bracer_HeartofWinter/Bracer_HeartofWinter_Yellow_Texture.png",
+        "BaseColor": [
+          "#f5d094"
+        ]
+      }
+    }
+  },
+  {
+    "Id": "HytaleAlumni_Bracelet",
+    "Name": "avatarCustomization.gloves.HytaleAlumni_Bracelet.name",
+    "Model": "Cosmetics/Gloves/Partner_Bracelets/HytaleAlumni_Bracelet_L.blockymodel",
+    "GradientSet": "Colored_Cotton",
+    "Variants": {
+      "LeftArm": {
+        "Model": "Cosmetics/Gloves/Partner_Bracelets/HytaleAlumni_Bracelet_L.blockymodel",
+        "GreyscaleTexture": "Cosmetics/Gloves/Partner_Bracelets/HytaleAlumni_Bracelet.png",
+        "NameKey": "avatarCustomization.variants.left_arm.name",
+        "Particles": [
+              {
+                "SystemId": "Cosmetic_Partner1",
+                "TargetNodeName": "L-Forearm",
+                "PositionOffset": {
+                  "X": 0.12,
+                  "Y": -0.03
+                }
+              }
+        ]
+      },
+      "RightArm": {
+        "Model": "Cosmetics/Gloves/Partner_Bracelets/HytaleAlumni_Bracelet_R.blockymodel",
+        "GreyscaleTexture": "Cosmetics/Gloves/Partner_Bracelets/HytaleAlumni_Bracelet.png",
+        "NameKey": "avatarCustomization.variants.right_arm.name",
+        "Particles": [
+              {
+                "SystemId": "Cosmetic_Partner1",
+                "TargetNodeName": "R-Forearm",
+                "PositionOffset": {
+                  "X": -0.12,
+                  "Y": -0.03
+                }
+              }
+        ]
+      },
+      "LeftArmNoEffects": {
+        "Model": "Cosmetics/Gloves/Partner_Bracelets/HytaleAlumni_Bracelet_L.blockymodel",
+        "GreyscaleTexture": "Cosmetics/Gloves/Partner_Bracelets/HytaleAlumni_Bracelet.png",
+        "NameKey": "avatarCustomization.variants.left_arm_noeffects.name"
+      },
+      "RightArmNoEffects": {
+        "Model": "Cosmetics/Gloves/Partner_Bracelets/HytaleAlumni_Bracelet_R.blockymodel",
+        "GreyscaleTexture": "Cosmetics/Gloves/Partner_Bracelets/HytaleAlumni_Bracelet.png",
+        "NameKey": "avatarCustomization.variants.right_arm_noeffects.name"
+      }
+    },
+    "GreyscaleTexture": "Cosmetics/Gloves/Partner_Bracelets/HytaleAlumni_Bracelet.png",
+    "Entitlements": [
+      "cosmetics.alumni"
+    ],
+    "HiddenIfLocked": true
+  },
+  {
+    "Id": "Creator_Bracelet",
+    "Name": "avatarCustomization.gloves.Creator_Bracelet.name",
+    "Model": "Cosmetics/Gloves/Partner_Bracelets/Creator_Bracelet_L.blockymodel",
+    "GradientSet": "Colored_Cotton",
+    "Variants": {
+      "LeftArm": {
+        "Model": "Cosmetics/Gloves/Partner_Bracelets/Creator_Bracelet_L.blockymodel",
+        "GreyscaleTexture": "Cosmetics/Gloves/Partner_Bracelets/Creator_Bracelet.png",
+        "NameKey": "avatarCustomization.variants.left_arm.name",
+        "Particles": [
+          {
+            "SystemId": "Cosmetic_Partner2",
+            "TargetNodeName": "L-Forearm",
+            "PositionOffset": {
+              "X": 0.09,
+              "Y": -0.03,
+              "Z": -0.01
+            }
+          }
+        ]
+      },
+      "RightArm": {
+        "Model": "Cosmetics/Gloves/Partner_Bracelets/Creator_Bracelet_R.blockymodel",
+        "GreyscaleTexture": "Cosmetics/Gloves/Partner_Bracelets/Creator_Bracelet.png",
+        "NameKey": "avatarCustomization.variants.right_arm.name",
+        "Particles": [
+          {
+            "SystemId": "Cosmetic_Partner2",
+            "TargetNodeName": "R-Forearm",
+            "PositionOffset": {
+              "X": -0.09,
+              "Y": -0.03,
+              "Z": -0.01
+            }
+          }
+        ]
+      },
+      "LeftArmNoEffects": {
+        "Model": "Cosmetics/Gloves/Partner_Bracelets/Creator_Bracelet_L.blockymodel",
+        "GreyscaleTexture": "Cosmetics/Gloves/Partner_Bracelets/Creator_Bracelet.png",
+        "NameKey": "avatarCustomization.variants.left_arm_noeffects.name"
+      },
+      "RightArmNoEffects": {
+        "Model": "Cosmetics/Gloves/Partner_Bracelets/Creator_Bracelet_R.blockymodel",
+        "GreyscaleTexture": "Cosmetics/Gloves/Partner_Bracelets/Creator_Bracelet.png",
+        "NameKey": "avatarCustomization.variants.right_arm_noeffects.name"
+      }
+    },
+    "GreyscaleTexture": "Cosmetics/Gloves/Partner_Bracelets/Creator_Bracelet.png",
+    "Entitlements": [
+      "cosmetics.creator"
+    ],
+    "HiddenIfLocked": true
+  },
+  {
+    "Id": "Partner_Bracelet",
+    "Name": "avatarCustomization.gloves.Partner_Bracelet.name",
+    "Model": "Cosmetics/Gloves/Partner_Bracelets/Partner_Bracelet_L.blockymodel",
+    "Variants": {
+      "LeftArm": {
+        "Model": "Cosmetics/Gloves/Partner_Bracelets/Partner_Bracelet_L.blockymodel",
+        "GreyscaleTexture": "Cosmetics/Gloves/Partner_Bracelets/Partner_Bracelet.png",
+        "NameKey": "avatarCustomization.variants.left_arm.name",
+        "Textures": {
+          "Default": {
+            "Texture": "Cosmetics/Gloves/Partner_Bracelets/Partner_Bracelet.png",
+            "BaseColor": [
+              "#ff973a"
+            ]
+          }
+        },
+        "Particles": [
+          {
+            "SystemId": "Cosmetic_Partner4",
+            "TargetNodeName": "L-Forearm",
+            "PositionOffset": {
+              "X": 0.095,
+              "Y": -0.035
+            }
+          }
+        ]
+      },
+      "RightArm": {
+        "Model": "Cosmetics/Gloves/Partner_Bracelets/Partner_Bracelet_R.blockymodel",
+        "GreyscaleTexture": "Cosmetics/Gloves/Partner_Bracelets/Partner_Bracelet.png",
+        "NameKey": "avatarCustomization.variants.right_arm.name",
+        "Textures": {
+          "Default": {
+            "Texture": "Cosmetics/Gloves/Partner_Bracelets/Partner_Bracelet.png",
+            "BaseColor": [
+              "#ff973a"
+            ]
+          }
+        },
+        "Particles": [
+          {
+            "SystemId": "Cosmetic_Partner4",
+            "TargetNodeName": "R-Forearm",
+            "PositionOffset": {
+              "X": -0.095,
+              "Y": -0.035
+            }
+          }
+        ]
+      },
+      "LeftArmNoEffects": {
+        "Model": "Cosmetics/Gloves/Partner_Bracelets/Partner_Bracelet_L.blockymodel",
+        "GreyscaleTexture": "Cosmetics/Gloves/Partner_Bracelets/Partner_Bracelet.png",
+        "NameKey": "avatarCustomization.variants.left_arm_noeffects.name",
+        "Textures": {
+          "Default": {
+            "Texture": "Cosmetics/Gloves/Partner_Bracelets/Partner_Bracelet.png",
+            "BaseColor": [
+              "#ff973a"
+            ]
+          }
+        }
+      },
+      "RightArmNoEffects": {
+        "Model": "Cosmetics/Gloves/Partner_Bracelets/Partner_Bracelet_R.blockymodel",
+        "GreyscaleTexture": "Cosmetics/Gloves/Partner_Bracelets/Partner_Bracelet.png",
+        "NameKey": "avatarCustomization.variants.right_arm_noeffects.name",
+        "Textures": {
+          "Default": {
+            "Texture": "Cosmetics/Gloves/Partner_Bracelets/Partner_Bracelet.png",
+            "BaseColor": [
+              "#ff973a"
+            ]
+          }
+        }
+      }
+    },
+    "Textures": {
+      "Default": {
+        "Texture": "Cosmetics/Gloves/Partner_Bracelets/Partner_Bracelet.png",
+        "BaseColor": [
+          "#ff973a"
+        ]
+      }
+    },
+    "Entitlements": [
+      "cosmetics.partner"
+    ],
+    "HiddenIfLocked": true
+  },
+  {
+    "Id": "Services_Bracelet",
+    "Name": "avatarCustomization.gloves.Services_Bracelet.name",
+    "Model": "Cosmetics/Gloves/Partner_Bracelets/Services_Bracelet_L.blockymodel",
+    "GradientSet": "Colored_Cotton",
+    "Variants": {
+      "LeftArm": {
+        "Model": "Cosmetics/Gloves/Partner_Bracelets/Services_Bracelet_L.blockymodel",
+        "GreyscaleTexture": "Cosmetics/Gloves/Partner_Bracelets/Services_Bracelet.png",
+        "NameKey": "avatarCustomization.variants.left_arm.name",
+        "Particles": [
+          {
+            "SystemId": "Cosmetic_Partner3",
+            "TargetNodeName": "L-Forearm",
+            "Scale": 1.3,
+            "PositionOffset": {
+              "X": 0.14,
+              "Y": -0.035,
+              "Z": 0.07
+            }
+          },
+          {
+            "SystemId": "Cosmetic_Partner3",
+            "TargetNodeName": "L-Forearm",
+            "Scale": 1.3,
+            "RotationOffset": {
+              "Yaw": 180,
+              "Pitch": 22.5
+            },
+            "PositionOffset": {
+              "X": 0.14,
+              "Y": -0.035,
+              "Z": -0.07
+            }
+          }
+        ]
+      },
+      "RightArm": {
+        "Model": "Cosmetics/Gloves/Partner_Bracelets/Services_Bracelet_R.blockymodel",
+        "GreyscaleTexture": "Cosmetics/Gloves/Partner_Bracelets/Services_Bracelet.png",
+        "NameKey": "avatarCustomization.variants.right_arm.name",
+        "Particles": [
+          {
+            "SystemId": "Cosmetic_Partner3",
+            "TargetNodeName": "R-Forearm",
+            "Scale": 1.3,
+            "RotationOffset": {
+              "Yaw": 180,
+              "Pitch": 22.5
+            },
+            "PositionOffset": {
+              "X": -0.14,
+              "Y": -0.035,
+              "Z": -0.07
+            }
+          },
+          {
+            "SystemId": "Cosmetic_Partner3",
+            "TargetNodeName": "R-Forearm",
+            "Scale": 1.3,
+            "PositionOffset": {
+              "X": -0.14,
+              "Y": -0.035,
+              "Z": 0.07
+            }
+          }
+        ]
+      },
+      "LeftArmNoEffects": {
+        "Model": "Cosmetics/Gloves/Partner_Bracelets/Services_Bracelet_L.blockymodel",
+        "GreyscaleTexture": "Cosmetics/Gloves/Partner_Bracelets/Services_Bracelet.png",
+        "NameKey": "avatarCustomization.variants.left_arm_noeffects.name"
+      },
+      "RightArmNoEffects": {
+        "Model": "Cosmetics/Gloves/Partner_Bracelets/Services_Bracelet_R.blockymodel",
+        "GreyscaleTexture": "Cosmetics/Gloves/Partner_Bracelets/Services_Bracelet.png",
+        "NameKey": "avatarCustomization.variants.right_arm_noeffects.name"
+      }
+    },
+    "GreyscaleTexture": "Cosmetics/Gloves/Partner_Bracelets/Services_Bracelet.png",
+    "Entitlements": [
+      "cosmetics.services"
+    ],
+    "HiddenIfLocked": true
+  },
+  {
+    "Id": "Translator_Bracelet",
+    "Name": "avatarCustomization.gloves.Translator_Bracelet.name",
+    "Model": "Cosmetics/Gloves/Partner_Bracelets/Translator_Bracelet_L.blockymodel",
+    "GradientSet": "Colored_Cotton",
+    "Variants": {
+      "LeftArm": {
+        "Model": "Cosmetics/Gloves/Partner_Bracelets/Translator_Bracelet_L.blockymodel",
+        "GreyscaleTexture": "Cosmetics/Gloves/Partner_Bracelets/Translator_Bracelet.png",
+        "NameKey": "avatarCustomization.variants.left_arm.name",
+        "Particles": [
+          {
+            "SystemId": "Cosmetic_Partner5",
+            "TargetNodeName": "L-Forearm",
+            "RotationOffset": {
+              "Yaw": 180
+            },
+            "PositionOffset": {
+              "X": 0.21,
+              "Y": -0.06,
+              "Z": -0.01
+            }
+          }
+        ]
+      },
+      "RightArm": {
+        "Model": "Cosmetics/Gloves/Partner_Bracelets/Translator_Bracelet_R.blockymodel",
+        "GreyscaleTexture": "Cosmetics/Gloves/Partner_Bracelets/Translator_Bracelet.png",
+        "NameKey": "avatarCustomization.variants.right_arm.name",
+        "Particles": [
+          {
+            "SystemId": "Cosmetic_Partner5",
+            "TargetNodeName": "R-Forearm",
+            "PositionOffset": {
+              "X": -0.21,
+              "Y": -0.05,
+              "Z": 0.02
+            }
+          }
+        ]
+      },
+      "LeftArmNoEffects": {
+        "Model": "Cosmetics/Gloves/Partner_Bracelets/Translator_Bracelet_L.blockymodel",
+        "GreyscaleTexture": "Cosmetics/Gloves/Partner_Bracelets/Translator_Bracelet.png",
+        "NameKey": "avatarCustomization.variants.left_arm_noeffects.name"
+      },
+      "RightArmNoEffects": {
+        "Model": "Cosmetics/Gloves/Partner_Bracelets/Translator_Bracelet_R.blockymodel",
+        "GreyscaleTexture": "Cosmetics/Gloves/Partner_Bracelets/Translator_Bracelet.png",
+        "NameKey": "avatarCustomization.variants.right_arm_noeffects.name"
+      }
+    },
+    "GreyscaleTexture": "Cosmetics/Gloves/Partner_Bracelets/Translator_Bracelet.png",
+    "Entitlements": [
+      "cosmetics.translator"
+    ],
+    "HiddenIfLocked": true
+  },
+  {
+    "Id": "FirstLightModder_Bracelet",
+    "Name": "avatarCustomization.gloves.FirstLightModder_Bracelet.name",
+    "Model": "Cosmetics/Gloves/Partner_Bracelets/Modder_Bracelet_L.blockymodel",
+    "Variants": {
+      "LeftArm": {
+        "Model": "Cosmetics/Gloves/Partner_Bracelets/Modder_Bracelet_L.blockymodel",
+        "GreyscaleTexture": "Cosmetics/Gloves/Partner_Bracelets/Modder_Bracelet.png",
+        "NameKey": "avatarCustomization.variants.left_arm.name",
+        "Textures": {
+          "Default": {
+            "Texture": "Cosmetics/Gloves/Partner_Bracelets/Modder_Bracelet.png",
+            "BaseColor": [
+              "#ffcb3a"
+            ]
+          }
+        },
+        "Particles": [
+          {
+            "SystemId": "Cosmetic_Partner3",
+            "TargetNodeName": "L-Forearm",
+            "Scale": 2,
+            "PositionOffset": {
+              "X": 0.095,
+              "Y": -0.03
+            }
+          }
+        ]
+      },
+      "RightArm": {
+        "Model": "Cosmetics/Gloves/Partner_Bracelets/Modder_Bracelet_R.blockymodel",
+        "GreyscaleTexture": "Cosmetics/Gloves/Partner_Bracelets/Modder_Bracelet.png",
+        "NameKey": "avatarCustomization.variants.right_arm.name",
+        "Textures": {
+          "Default": {
+            "Texture": "Cosmetics/Gloves/Partner_Bracelets/Modder_Bracelet.png",
+            "BaseColor": [
+              "#ffcb3a"
+            ]
+          }
+        },
+        "Particles": [
+          {
+            "SystemId": "Cosmetic_Partner3",
+            "TargetNodeName": "R-Forearm",
+            "Scale": 2,
+            "PositionOffset": {
+              "X": -0.095,
+              "Y": -0.03
+            }
+          }
+        ]
+      },
+      "LeftArmNoEffects": {
+        "Model": "Cosmetics/Gloves/Partner_Bracelets/Modder_Bracelet_L.blockymodel",
+        "GreyscaleTexture": "Cosmetics/Gloves/Partner_Bracelets/Modder_Bracelet.png",
+        "NameKey": "avatarCustomization.variants.left_arm_noeffects.name",
+        "Textures": {
+          "Default": {
+            "Texture": "Cosmetics/Gloves/Partner_Bracelets/Modder_Bracelet.png",
+            "BaseColor": [
+              "#ffcb3a"
+            ]
+          }
+        }
+      },
+      "RightArmNoEffects": {
+        "Model": "Cosmetics/Gloves/Partner_Bracelets/Modder_Bracelet_R.blockymodel",
+        "GreyscaleTexture": "Cosmetics/Gloves/Partner_Bracelets/Modder_Bracelet.png",
+        "NameKey": "avatarCustomization.variants.right_arm_noeffects.name",
+        "Textures": {
+          "Default": {
+            "Texture": "Cosmetics/Gloves/Partner_Bracelets/Modder_Bracelet.png",
+            "BaseColor": [
+              "#ffcb3a"
+            ]
+          }
+        }
+      }
+    },
+    "Textures": {
+      "Default": {
+        "Texture": "Cosmetics/Gloves/Partner_Bracelets/Modder_Bracelet.png",
+        "BaseColor": [
+          "#ffcb3a"
+        ]
+      }
+    },
+    "Entitlements": [
+      "cosmetics.first_light_modder"
+    ],
+    "HiddenIfLocked": true
   }
 ]

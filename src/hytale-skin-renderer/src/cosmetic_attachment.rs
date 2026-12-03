@@ -477,16 +477,8 @@ pub fn attach_cosmetic_with_provider(
 		}
 
 		// 1. Resolve Variant
-		// A variant-level fallback forces its variant; otherwise match a modifier against
-		// a variant key (a stale variant the new part lacks won't match and drops to default).
-		let variant_id = resolution.forced_variant.as_deref().or_else(|| {
-			def.variants.as_ref().and_then(|variants| {
-				modifiers
-					.iter()
-					.find(|&&m| variants.contains_key(m))
-					.copied()
-			})
-		});
+		// A stale variant the new part lacks won't match and drops to default.
+		let variant_id = resolution.variant_id(&modifiers);
 
 		// 2. Resolve Color
 		// Find if any modifier looks like a color.

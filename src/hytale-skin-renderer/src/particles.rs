@@ -5,6 +5,7 @@
 
 use crate::asset_provider::AssetProvider;
 use crate::cosmetic_attachment::find_node_by_name;
+use crate::renderer::RenderableFace;
 use crate::scene::SceneNode;
 use crate::texture::Texture;
 use glam::{Mat4, Vec2, Vec3};
@@ -171,6 +172,7 @@ pub fn snapshot(
 	particles: &[ModelParticle],
 	manifest: &ParticleManifest,
 	nodes: &[SceneNode],
+	faces: &[RenderableFace],
 	asset_provider: &dyn AssetProvider,
 	asset_root: &str,
 ) -> Vec<ParticleSprite> {
@@ -182,8 +184,8 @@ pub fn snapshot(
 			continue;
 		};
 		let anchor = match &particle.target_node_name {
-			Some(name) => match find_node_by_name(nodes, name) {
-				Some(node) => node.transform,
+			Some(name) => match find_anchor(nodes, faces, name) {
+				Some(transform) => transform,
 				None => continue,
 			},
 			None => Mat4::IDENTITY,
@@ -219,6 +221,18 @@ pub fn snapshot(
 	}
 
 	sprites
+}
+
+/// Player bones first, then nodes of attached cosmetic models (e.g. a cape's `Cape1`), which only survive as faces.
+fn find_anchor(nodes: &[SceneNode], faces: &[RenderableFace], name: &str) -> Option<Mat4> {
+	find_node_by_name(nodes, name)
+		.map(|node| node.transform)
+		.or_else(|| {
+			faces
+				.iter()
+				.find(|face| face.node_name.as_deref() == Some(name))
+				.map(|face| face.transform)
+		})
 }
 
 fn spawner_sprites(
@@ -357,19 +371,20 @@ impl<'a> Keyframes<'a> {
 			.collect();
 		let max = samples.iter().copied().fold(f32::MIN, f32::max);
 
-		let mut best = (0usize, 0usize);
+		let mut best: Option<(usize, usize)> = None;
 		let mut run_start = None;
 		for (t, &opacity) in samples.iter().enumerate() {
 			if (opacity - max).abs() <= 1e-4 {
 				let start = *run_start.get_or_insert(t);
-				if t - start > best.1 - best.0 {
-					best = (start, t);
+				if best.is_none_or(|(s, e)| t - start > e - s) {
+					best = Some((start, t));
 				}
 			} else {
 				run_start = None;
 			}
 		}
-		(best.0 + best.1) as f32 / 2.0
+		let (start, end) = best.unwrap_or_default();
+		(start + end) as f32 / 2.0
 	}
 
 	/// Linearly interpolated value of a property, holding the first/last keyframe outside its range
@@ -466,6 +481,14 @@ mod tests {
 		assert_eq!(stink.peak_time(), 57.5);
 		let flies = Keyframes::new(&manifest.spawners["Flies"].particle.animation);
 		assert_eq!(flies.peak_time(), 45.0);
+	}
+
+	#[test]
+	fn peak_lands_on_single_keyframe_maximum() {
+		let manifest = bundled_manifest();
+		// Aurora opacity only reaches 1 at the 43% keyframe; missing it would pose the fully transparent first frame.
+		let aurora = Keyframes::new(&manifest.spawners["Cosmetic_Aurora"].particle.animation);
+		assert_eq!(aurora.peak_time(), 43.0);
 	}
 
 	#[test]

@@ -32,6 +32,11 @@ interface ParticleManifest {
 	Spawners: Record<string, ParticleSpawnerJson>;
 }
 
+interface ParticleOwner {
+	Particles?: { SystemId?: string; }[];
+	Variants?: Record<string, { Particles?: { SystemId?: string; }[]; }>;
+}
+
 type Patchline = 'release' | 'pre-release';
 
 function getDefaultInstallPath(patchline: Patchline): string {
@@ -196,8 +201,9 @@ async function buildParticleManifest(
 		if (!Array.isArray(content)) {
 			continue;
 		}
-		for (const definition of content as { Particles?: { SystemId?: string; }[]; }[]) {
-			for (const particle of definition.Particles ?? []) {
+		for (const definition of content as ParticleOwner[]) {
+			const variantParticles = Object.values(definition.Variants ?? {}).flatMap(variant => variant.Particles ?? []);
+			for (const particle of [...definition.Particles ?? [], ...variantParticles]) {
 				const systemId = particle.SystemId;
 				if (!systemId || manifest.Systems[systemId]) {
 					continue;

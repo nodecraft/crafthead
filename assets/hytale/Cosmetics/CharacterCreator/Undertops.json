@@ -79,7 +79,7 @@
       }
     }
   },
-    {
+  {
     "Id": "SleevelessButtonedShirt",
     "Name": "avatarCustomization.undertops.Sleeveless_ButtonedShirt.name",
     "Model": "Cosmetics/Undertops/LongSleeveShirtCollar_Sleeveless.blockymodel",
@@ -718,5 +718,126 @@
         "Icon": "CharacterCreator/VariantIcons/Faded_TShirt/Lightning.png"
       }
     }
+  },
+  {
+    "Id": "Nordic_Shirt",
+    "Name": "avatarCustomization.undertops.Nordic_Shirt.name",
+    "Model": "Cosmetics/Undertops/LongSleeveShirt.blockymodel",
+    "GreyscaleTexture": "Cosmetics/Undertops/LongSleeveShirt_Textures/Nordic_Shirt/Nordic_Shirt_Greyscale.png",
+    "GradientSet": "Fantasy_Cotton",
+    "Variants": {
+      "Pattern": {
+        "GreyscaleTexture": "Cosmetics/Undertops/LongSleeveShirt_Textures/Nordic_Shirt/Nordic_Shirt_Greyscale.png",
+        "Model": "Cosmetics/Undertops/LongSleeveShirt.blockymodel",
+        "NameKey": "avatarCustomization.variants.pattern.NordicShirt",
+        "Icon": "CharacterCreator/VariantIcons/NordicShirt/NordicShirt.png"
+      },
+      "Pattern2": {
+        "GreyscaleTexture": "Cosmetics/Undertops/LongSleeveShirt_Textures/Nordic_Shirt/Nordic_Shirt2_Greyscale.png",
+        "Model": "Cosmetics/Undertops/LongSleeveShirt.blockymodel",
+        "NameKey": "avatarCustomization.variants.pattern.NordicShirt2",
+        "Icon": "CharacterCreator/VariantIcons/NordicShirt/NordicShirt2.png"
+      },
+      "Pattern3": {
+        "GreyscaleTexture": "Cosmetics/Undertops/LongSleeveShirt_Textures/Nordic_Shirt/Nordic_Shirt3_Greyscale.png",
+        "Model": "Cosmetics/Undertops/LongSleeveShirt.blockymodel",
+        "NameKey": "avatarCustomization.variants.pattern.NordicShirt3",
+        "Icon": "CharacterCreator/VariantIcons/NordicShirt/NordicShirt3.png"
+      }
+    },
+    "Entitlements": [
+      "game.base",
+      "game.deluxe",
+      "game.founder"
+    ]
+  },
+  {
+    "Id": "Nordic_Top",
+    "Name": "avatarCustomization.undertops.Nordic_Top.name",
+    "Model": "Cosmetics/Undertops/LongSleeveShirt.blockymodel",
+    "GreyscaleTexture": "Cosmetics/Undertops/LongSleeveShirt_Textures/Nordic_Top/Nordic_Top_Greyscale.png",
+    "GradientSet": "Fantasy_Cotton",
+    "Variants": {
+      "Pattern": {
+        "GreyscaleTexture": "Cosmetics/Undertops/LongSleeveShirt_Textures/Nordic_Top/Nordic_Top_Greyscale.png",
+        "Model": "Cosmetics/Undertops/LongSleeveShirt.blockymodel",
+        "NameKey": "avatarCustomization.variants.pattern.NordicTop",
+        "Icon": "CharacterCreator/VariantIcons/NordicTop/NordicTop.png"
+      },
+      "Pattern2": {
+        "GreyscaleTexture": "Cosmetics/Undertops/LongSleeveShirt_Textures/Nordic_Top/Nordic_Top2_Greyscale.png",
+        "Model": "Cosmetics/Undertops/LongSleeveShirt.blockymodel",
+        "NameKey": "avatarCustomization.variants.pattern.NordicTop2",
+        "Icon": "CharacterCreator/VariantIcons/NordicTop/NordicTop2.png"
+      },
+      "Pattern3": {
+        "GreyscaleTexture": "Cosmetics/Undertops/LongSleeveShirt_Textures/Nordic_Top/Nordic_Top3_Greyscale.png",
+        "Model": "Cosmetics/Undertops/LongSleeveShirt.blockymodel",
+        "NameKey": "avatarCustomization.variants.pattern.NordicTop3",
+        "Icon": "CharacterCreator/VariantIcons/NordicTop/NordicTop3.png"
+      }
+    },
+    "Entitlements": [
+      "game.base",
+      "game.deluxe",
+      "game.founder"
+    ]
+  },
+  {
+    "Id": "Garden_Shirt",
+    "Name": "avatarCustomization.undertops.Garden_Shirt.name",
+    "Model": "Cosmetics/Undertops/Tshirt.blockymodel",
+    "GradientSet": "Pastel_Cotton",
+    "GreyscaleTexture": "Cosmetics/Undertops/Tshirt_Textures/Garden_Shirt.png"
+  },
+  {
+    "Id": "Translator_TShirt",
+    "Name": "avatarCustomization.undertops.Translator_TShirt.name",
+    "GradientSet": "Colored_Cotton",
+    "Model": "Cosmetics/Undertops/Tshirt.blockymodel",
+    "GreyscaleTexture": "Cosmetics/Undertops/Tee_Translator.png",
+    "Entitlements": [
+      "cosmetics.translator"
+    ],
+    "HiddenIfLocked": true
+  },
+  {
+    "Id": "Services_TShirt",
+    "Name": "avatarCustomization.undertops.Services_TShirt.name",
+    "GradientSet": "Colored_Cotton",
+    "Model": "Cosmetics/Undertops/Tshirt.blockymodel",
+    "GreyscaleTexture": "Cosmetics/Undertops/Tee_ThirdPartyService.png",
+    "Entitlements": [
+      "cosmetics.services"
+    ],
+    "HiddenIfLocked": true
+  },
+  {
+    "Id": "Partner_TShirt",
+    "Name": "avatarCustomization.undertops.Partner_TShirt.name",
+    "GradientSet": "Fantasy_Cotton_Dark",
+    "Model": "Cosmetics/Undertops/Tshirt.blockymodel",
+    "GreyscaleTexture": "Cosmetics/Undertops/Tee_Partner.png",
+    "Entitlements": [
+      "cosmetics.partner"
+    ],
+    "HiddenIfLocked": true
+  },
+  {
+    "Id": "HypixelTeam_Jersey",
+    "Name": "avatarCustomization.undertops.HypixelTeam_Jersey.name",
+    "Model": "Cosmetics/Undertops/Jersey_Hypixel.blockymodel",
+    "Textures": {
+      "Default": {
+        "Texture": "Cosmetics/Undertops/Jersey_Hypixel.png",
+        "BaseColor": [
+          "#35758c"
+        ]
+      }
+    },
+    "Entitlements": [
+      "cosmetics.hypixel_team"
+    ],
+    "HiddenIfLocked": true
   }
 ]

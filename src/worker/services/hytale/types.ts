@@ -51,6 +51,7 @@ export interface CosmeticVariant {
 	Textures?: Record<string, CosmeticTexture>;
 	// Old part id this variant replaces; saved skins referencing it remap here (renamed variant).
 	FallbackPartId?: string;
+	Particles?: ModelParticle[];
 }
 
 /**

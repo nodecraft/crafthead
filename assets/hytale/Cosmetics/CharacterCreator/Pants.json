@@ -738,5 +738,69 @@
     "Entitlements": [
       "game.founder"
     ]
+  },
+  {
+    "Id": "Nordic_Dress",
+    "Name": "avatarCustomization.pants.Nordic_Dress.name",
+    "Model": "Cosmetics/Overpants/Dress.blockymodel",
+    "GreyscaleTexture": "Cosmetics/Overpants/Dress_Textures/Nordic_Dress/Nordic_Dress_Greyscale.png",
+    "GradientSet": "Fantasy_Cotton",
+    "Variants": {
+      "Pattern": {
+        "GreyscaleTexture": "Cosmetics/Overpants/Dress_Textures/Nordic_Dress/Nordic_Dress_Greyscale.png",
+        "Model": "Cosmetics/Overpants/Dress.blockymodel",
+        "NameKey": "avatarCustomization.variants.pattern.NordicDress",
+        "Icon": "CharacterCreator/VariantIcons/NordicTop/NordicTop.png"
+      },
+      "Pattern2": {
+        "GreyscaleTexture": "Cosmetics/Overpants/Dress_Textures/Nordic_Dress/Nordic_Dress2_Greyscale.png",
+        "Model": "Cosmetics/Overpants/Dress.blockymodel",
+        "NameKey": "avatarCustomization.variants.pattern.NordicDress2",
+        "Icon": "CharacterCreator/VariantIcons/NordicTop/NordicTop2.png"
+      },
+      "Pattern3": {
+        "GreyscaleTexture": "Cosmetics/Overpants/Dress_Textures/Nordic_Dress/Nordic_Dress3_Greyscale.png",
+        "Model": "Cosmetics/Overpants/Dress.blockymodel",
+        "NameKey": "avatarCustomization.variants.pattern.NordicDress3",
+        "Icon": "CharacterCreator/VariantIcons/NordicTop/NordicTop3.png"
+      }
+    },
+    "Entitlements": [
+      "game.base",
+      "game.deluxe",
+      "game.founder"
+    ]
+  },
+  {
+    "Id": "Nordic_Pants",
+    "Name": "avatarCustomization.pants.Nordic_Pants.name",
+    "Model": "Cosmetics/Pants/Pants_Slim.blockymodel",
+    "GradientSet": "Fantasy_Cotton",
+    "GreyscaleTexture": "Cosmetics/Pants/Pants_Slim_Textures/Nordic_Pants/Nordic_Pants_Greyscale.png",
+    "Variants": {
+      "Pattern": {
+        "GreyscaleTexture": "Cosmetics/Pants/Pants_Slim_Textures/Nordic_Pants/Nordic_Pants_Greyscale.png",
+        "Model": "Cosmetics/Pants/Pants_Slim.blockymodel",
+        "NameKey": "avatarCustomization.variants.pattern.NordicPants",
+        "Icon": "CharacterCreator/VariantIcons/NordicShirt/NordicShirt.png"
+      },
+      "Pattern2": {
+        "GreyscaleTexture": "Cosmetics/Pants/Pants_Slim_Textures/Nordic_Pants/Nordic_Pants2_Greyscale.png",
+        "Model": "Cosmetics/Pants/Pants_Slim.blockymodel",
+        "NameKey": "avatarCustomization.variants.pattern.NordicPants2",
+        "Icon": "CharacterCreator/VariantIcons/NordicShirt/NordicShirt2.png"
+      },
+      "Pattern3": {
+        "GreyscaleTexture": "Cosmetics/Pants/Pants_Slim_Textures/Nordic_Pants/Nordic_Pants3_Greyscale.png",
+        "Model": "Cosmetics/Pants/Pants_Slim.blockymodel",
+        "NameKey": "avatarCustomization.variants.pattern.NordicPants3",
+        "Icon": "CharacterCreator/VariantIcons/NordicShirt/NordicShirt3.png"
+      }
+    },
+    "Entitlements": [
+      "game.base",
+      "game.deluxe",
+      "game.founder"
+    ]
   }
 ]

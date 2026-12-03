@@ -115,5 +115,13 @@
     "Name": "avatarCustomization.emotes.DancePop.name",
     "Icon": "Icons/Emotes/DancePop.png",
     "HideItemInHand": true
+  },
+  {
+    "Id": "SitGround",
+    "Animation": "Characters/Animations/Flavor/Sit_Ground.blockyanim",
+    "Name": "avatarCustomization.emotes.SitGround.name",
+    "Icon": "Icons/Emotes/Sit@2x.png",
+    "IsLooping": true,
+    "HideItemInHand": true
   }
 ]

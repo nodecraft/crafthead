@@ -342,7 +342,8 @@ export async function resolveCosmetic(
 	]);
 
 	const particleTexturePaths: string[] = [];
-	for (const { SystemId: systemId } of definition.Particles ?? []) {
+	const variantParticles = effectiveVariant ? definition.Variants?.[effectiveVariant]?.Particles : undefined;
+	for (const { SystemId: systemId } of [...definition.Particles ?? [], ...variantParticles ?? []]) {
 		for (const { SpawnerId: spawnerId } of PARTICLE_MANIFEST.Systems[systemId]?.Spawners ?? []) {
 			const texture = spawnerId ? PARTICLE_MANIFEST.Spawners[spawnerId]?.Particle?.Texture : undefined;
 			if (texture) {
